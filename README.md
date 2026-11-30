@@ -7,7 +7,7 @@
 
 ## Скриншоты
 
-![Список пользователей](screenshots/list_screen.png)
+![Список пользователей](screenshots/photo_2026-11-30_23-33-05.jpg)
 ![Детальный экран](screenshots/detail_screen.png)
 
 ## Технологии
